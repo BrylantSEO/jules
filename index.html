@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Landing Page Guidelines Generator</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#00E599",
+            "background-light": "#F3F4F6",
+            "background-dark": "#0B0C1E",
+            "surface-dark": "#16182D",
+          },
+          fontFamily: {
+            display: ["Poppins", "sans-serif"],
+          },
+          borderRadius: {
+            DEFAULT: "0.5rem",
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200 antialiased">
+<div class="relative min-h-screen overflow-hidden">
+<div aria-hidden="true" class="absolute top-0 left-0 w-full h-full">
+<div class="absolute top-[-20%] left-[-20%] w-[600px] h-[600px] bg-purple-600/30 dark:bg-purple-600/20 rounded-full blur-3xl opacity-50"></div>
+<div class="absolute bottom-[-20%] right-[-20%] w-[500px] h-[500px] bg-primary/20 dark:bg-primary/10 rounded-full blur-3xl opacity-60"></div>
+</div>
+<header class="relative z-10 py-4 px-4 sm:px-6 lg:px-8">
+<nav class="container mx-auto flex justify-between items-center">
+<a class="flex items-center space-x-2" href="#">
+<span class="material-icons-outlined text-primary text-3xl">hub</span>
+<span class="text-xl font-bold tracking-tighter text-gray-900 dark:text-white">GuidelineGen</span>
+</a>
+<div class="flex items-center space-x-4">
+<button id="theme-toggle" class="material-icons-outlined text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors">light_mode</button>
+<a class="text-sm font-medium text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white transition-colors" href="#">Login</a>
+<a class="bg-primary text-gray-900 px-4 py-2 rounded-lg text-sm font-semibold hover:opacity-90 transition-opacity" href="#">Get Started</a>
+</div>
+</nav>
+</header>
+<main class="relative z-10 flex flex-col items-center justify-center text-center px-4 pt-16 sm:pt-24 lg:pt-32 pb-20">
+<div class="container mx-auto max-w-3xl">
+<h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tighter text-gray-900 dark:text-white leading-tight">
+          Craft High-Converting Landing Pages with AI
+        </h1>
+<p class="mt-6 max-w-xl mx-auto text-lg text-gray-600 dark:text-gray-400">
+          Receive expert, AI-powered guidelines tailored to your specific niche and idea. Stop guessing, start converting.
+        </p>
+<form class="mt-12 w-full max-w-xl mx-auto flex flex-col items-center gap-6">
+<div class="w-full">
+<label class="sr-only" for="niche">Your Business Niche</label>
+<div class="relative">
+<span class="material-icons-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">storefront</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors" id="niche" name="niche" placeholder="E.g., SaaS for dog walkers" type="text"/>
+</div>
+</div>
+<div class="w-full">
+<label class="sr-only" for="idea">Your Landing Page Idea</label>
+<div class="relative">
+<span class="material-icons-outlined absolute left-4 top-1/2 -translate-y-1/2 text-gray-400 dark:text-gray-500">lightbulb</span>
+<input class="w-full pl-12 pr-4 py-3 bg-white/50 dark:bg-gray-800/50 border border-gray-300 dark:border-gray-700 rounded-lg text-gray-900 dark:text-white placeholder-gray-500 dark:placeholder-gray-400 focus:ring-2 focus:ring-primary focus:border-transparent transition-colors" id="idea" name="idea" placeholder="E.g., A page to sign up for a free trial" type="text"/>
+</div>
+</div>
+<button class="w-full sm:w-auto mt-2 group flex items-center justify-center gap-2 px-8 py-3 bg-primary text-gray-900 text-lg font-semibold rounded-lg shadow-lg hover:opacity-90 transition-all transform hover:scale-105" type="submit">
+            Generate Guidelines
+            <span class="material-icons-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</button>
+</form>
+</div>
+</main>
+<section class="relative z-10 w-full pb-20 sm:pb-24 lg:pb-32">
+<div class="container mx-auto px-4">
+<div class="bg-white/50 dark:bg-surface-dark/50 backdrop-blur-sm rounded-xl p-6 sm:p-8 lg:p-12 border border-gray-200 dark:border-gray-800">
+<h2 class="text-3xl sm:text-4xl font-bold tracking-tight text-gray-900 dark:text-white text-center mb-10 lg:mb-16">See It In Action</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 text-left">
+<div class="bg-white dark:bg-background-dark p-6 rounded-lg border border-gray-200 dark:border-gray-700/50 flex flex-col">
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Niche</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Sustainable Fashion E-commerce</p>
+</div>
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Landing Page Idea</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Pre-launch sign-up for a new collection</p>
+</div>
+<div class="mt-auto">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider mb-2">Guidelines</p>
+<ul class="space-y-2">
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Use high-quality, authentic imagery of the products.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Clearly state the eco-friendly value proposition.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Offer an exclusive early-bird discount for sign-ups.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark p-6 rounded-lg border border-gray-200 dark:border-gray-700/50 flex flex-col">
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Niche</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">AI-Powered Productivity App</p>
+</div>
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Landing Page Idea</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Waitlist for a new feature launch</p>
+</div>
+<div class="mt-auto">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider mb-2">Guidelines</p>
+<ul class="space-y-2">
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Show a GIF or short video of the new feature in action.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Highlight 3 key benefits of the feature.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Use social proof like testimonials or user counts.</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark p-6 rounded-lg border border-gray-200 dark:border-gray-700/50 flex flex-col">
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Niche</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Local Coffee Roastery</p>
+</div>
+<div class="mb-4">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider">Landing Page Idea</p>
+<p class="text-gray-800 dark:text-gray-200 font-medium">Launch a coffee subscription service</p>
+</div>
+<div class="mt-auto">
+<p class="text-sm font-semibold text-primary uppercase tracking-wider mb-2">Guidelines</p>
+<ul class="space-y-2">
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Feature a clear pricing table with subscription tiers.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Include customer reviews and tasting notes.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons-outlined text-primary text-base mt-0.5 mr-2">check_circle</span>
+<span class="text-gray-600 dark:text-gray-400 text-sm">Emphasize the convenience and freshness of delivery.</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script src="js/app.js"></script>
+</body></html>
